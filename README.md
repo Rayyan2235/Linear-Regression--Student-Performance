@@ -1,4 +1,3 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/i7dyLg0s)
 # Linear Regression Project: Student Performance Prediction
 
 ---
@@ -142,17 +141,3 @@ To receive credit:
 
 ---
 
-
-## 8) Group Work
-
-You all are free to work in groups, around 2-3 people! Just please submit a copy of your code anyway, it just helps us keep track of who submitted what work. 
-
----
-
-## 9) Need help?
-
-- Re-read the comments in the notebook cells.
-- Check Colab console output for error messages—often they tell you exactly what’s missing.
-- Reach out to us!
-
-Good luck—and have fun building your first regression model! 🎓
